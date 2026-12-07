@@ -13,13 +13,16 @@ Browse the live catalog and install plugins with one click at **[mardo.app/plugi
 
 See all repositories on GitHub at **[github.com/orgs/mardo-plugins/repositories](https://github.com/orgs/mardo-plugins/repositories)**.
 
-## Build your own plugin
+## Build a plugin (with AI or by hand)
 
 A Mardo plugin is a plain local folder containing `plugin.json` and JavaScript running in an isolated worker process outside Mardo's core engine.
+
+**Building with an AI (Claude Code, Codex, etc.)? Have it start at the compact index first:**
+- **[Plugin API v1 — AI Index (start here)](https://github.com/FloofLogic/mardo/blob/main/docs/plugin-manual-index.md)** *(or run `mardo plugin manual --index` / MCP `read_plugin_manual`)*
+- **[Full Plugin API v1 Manual](https://github.com/FloofLogic/mardo/blob/main/docs/plugin-manual.md)**
 
 ```sh
 mardo plugin new my-plugin
 ```
 
-- **[Plugin API v1 Manual](https://github.com/FloofLogic/mardo/blob/main/docs/plugin-manual.md)** *(also built into the CLI via `mardo plugin manual`)*
 - **[Install Mardo](https://mardo.app/)**
