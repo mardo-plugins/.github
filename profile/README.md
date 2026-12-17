@@ -10,6 +10,9 @@ Browse the live catalog and install plugins with one click at **[mardo.app/plugi
 | --- | --- | --- | --- | --- |
 | [**File Explorer**](https://github.com/mardo-plugins/explorer) | `mardo.explorer` | `app` | 120 Hz native project tree with live Markdown & image preview, Apple Notes / VS Code / Obsidian navigation modes, folder CLI launch, and full file management. | `mardo plugin install mardo.explorer` |
 | [**JSX**](https://github.com/mardo-plugins/jsx) | `mardo.jsx` | `editor` | Runs the JSX in MDX documents in place, live as you write: components from the document, its imports, and `mdx-components.jsx`. | `mardo plugin install mardo.jsx` |
+| [**Callouts**](https://github.com/mardo-plugins/callouts) | `mardo.callouts` | `editor` | Render Obsidian callouts with custom titles, colors, icons, folding, and autocomplete. Requires Mardo 1.2.9+. | `mardo plugin install mardo.callouts` |
+| [**Git Heat**](https://github.com/mardo-plugins/git-heat) | `mardo.git-heat` | `editor` | See uncommitted Git changes and a heatmap of repeated edits beside the line numbers. Requires Mardo 1.2.9+. | `mardo plugin install mardo.git-heat` |
+| [**Large Super Search**](https://github.com/mardo-plugins/large-super-search) | `mardo.large-super-search` | `app` | Index and search multi-gigabyte logs, JSON, NDJSON, CSV, and text files with a live progress meter. Requires Mardo 1.2.8+. | `mardo plugin install mardo.large-super-search` |
 
 CLI commands require **Mardo → Use Mardo from Terminal…** (`mardo --version` should print `1.2.0` or newer). You can also install any plugin `.zip` or `.mardoplugin` folder directly via **Mardo → Settings (`⌘,`) → Plugins → Install…**.
 
