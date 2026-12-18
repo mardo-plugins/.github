@@ -13,6 +13,7 @@ Browse the live catalog and install plugins with one click at **[mardo.app/plugi
 | [**Callouts**](https://github.com/mardo-plugins/callouts) | `mardo.callouts` | `editor` | Render Obsidian callouts with custom titles, colors, icons, folding, and autocomplete. Requires Mardo 1.2.9+. | `mardo plugin install mardo.callouts` |
 | [**Git Heat**](https://github.com/mardo-plugins/git-heat) | `mardo.git-heat` | `editor` | See uncommitted Git changes and a heatmap of repeated edits beside the line numbers. Requires Mardo 1.2.9+. | `mardo plugin install mardo.git-heat` |
 | [**Large Super Search**](https://github.com/mardo-plugins/large-super-search) | `mardo.large-super-search` | `app` | Index and search multi-gigabyte logs, JSON, NDJSON, CSV, and text files with a live progress meter. Requires Mardo 1.2.8+. | `mardo plugin install mardo.large-super-search` |
+| [**Vi-Lite**](https://github.com/mardo-plugins/vi-lite) | `mardo.vi-lite` | `editor` | Lightweight Vi modal editing (Normal, Insert, Visual, text objects, registers, dot repeat, wrapped display lines, and Rendered Edit table/markup navigation) with 0 WebKit. Requires Mardo 1.2.8+. | `mardo plugin install mardo.vi-lite` |
 
 CLI commands require **Mardo → Use Mardo from Terminal…** (`mardo --version` should print `1.2.0` or newer). You can also install any plugin `.zip` or `.mardoplugin` folder directly via **Mardo → Settings (`⌘,`) → Plugins → Install…**.
 
